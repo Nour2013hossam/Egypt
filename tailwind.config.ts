@@ -86,6 +86,8 @@ export default {
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
         mono: ["var(--font-mono)"],
+        cairo: ["var(--font-cairo)"],
+        tajawal: ["var(--font-tajawal)"],
       },
       keyframes: {
         "accordion-down": {
